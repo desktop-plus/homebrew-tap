@@ -1,9 +1,9 @@
 cask "desktop-plus" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.7.1.0"
-  sha256 arm:   "4eb19a1629ec49f75b51a19dcec25291059e2c38d0b394399f333e3e279963a6",
-         intel: "d8ac05b4268a9617be5998f84841db1eaa15803f93bc0e5548b3f45ca503b427"
+  version "3.7.2.0"
+  sha256 arm:   "e408c183f0b844760313abe0a1236626f940456dc6c350048e211bb2123b3185",
+         intel: "1b26212a53351fc03efd0003aaeae87c53d7961853e06d001a54c3019c1fb7e4"
 
   url "https://github.com/desktop-plus/desktop-plus/releases/download/v#{version}/DesktopPlus-v#{version}-macOS-#{arch}.zip"
   name "Desktop Plus"
